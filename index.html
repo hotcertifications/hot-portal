@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Standalone page (GitHub Pages). Holds no data: it talks only to the portal's
+       Apps Script deployment, without cookies. Built by apps-script/build.sh. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta name="robots" content="noindex">
+  <title>HOT Professional Development</title>
+  <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="proto-banner" role="note"><strong>DEVELOPMENT</strong><span>Test data only</span></div>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/" aria-label="Heart of Texas Professional Development — home">
+        <span class="brand__mark" aria-hidden="true">HOT</span>
+        <span class="brand__text"><strong>Heart of Texas</strong><span>Professional Development</span></span>
+      </a>
+      <nav id="nav" class="nav" aria-label="Main"></nav>
+      <div id="user" class="user"></div>
+    </div>
+  </header>
+
+  <main id="main" class="main" tabindex="-1">
+    <noscript><p class="state">This portal needs JavaScript enabled.</p></noscript>
+  </main>
+
+  <nav id="tabbar" class="tabbar" aria-label="Main (mobile)"></nav>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="live-region" class="visually-hidden" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="portal.js"></script>
+</body>
+</html>
